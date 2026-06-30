@@ -5,20 +5,18 @@ export const EidiSection: React.FC = () => {
   return (
     <section className="w-full bg-amber-50 border-b-4 border-black py-16 px-6 lg:px-12">
       <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-        
-        {/* Left Side: Eidi Copy/Content Column Breakdown */}
+
+        {/* Left: Copy */}
         <div className="lg:col-span-7 space-y-8 order-2 lg:order-1">
           <div className="space-y-3">
-            <span className="bg-purple-300 text-black border-2 border-black font-black text-xs uppercase px-3 py-1 inline-block shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]">
-              Digital Eidi Mode
+            <span className="bg-purple-300 text-black border-2 border-black px-3 py-1 inline-block shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]">
+              <span className="type-eyebrow">DIGITAL EIDI MODE</span>
             </span>
-            <h2 className="text-4xl lg:text-5xl font-black text-black uppercase tracking-tight">
-              Eidi, sent with actual love. Not an IBAN string.
-            </h2>
+            <h2 className="type-h2 text-black">EIDI, SENT WITH LOVE. NOT AN IBAN STRING.</h2>
           </div>
 
           <div className="space-y-6">
-            
+
             {/* Feature 01 */}
             <div className="border-2 border-black p-5 bg-white shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
               <div className="flex items-start gap-4">
@@ -26,11 +24,9 @@ export const EidiSection: React.FC = () => {
                   ★
                 </span>
                 <div>
-                  <h3 className="font-black text-lg text-black uppercase">
-                    Ditch the white envelope.
-                  </h3>
-                  <p className="text-stone-700 font-medium text-sm mt-1 leading-relaxed">
-                    Chacha, Taya, or Nani can generate a custom, secure Eidi Link from WhatsApp in seconds. No complicated account routing required on their end.
+                  <h3 className="type-h3 text-black">DITCH THE WHITE ENVELOPE.</h3>
+                  <p className="type-body text-stone-700 text-sm mt-1">
+                    Chacha, Taya, or Nani can send a secure Eidi link straight from WhatsApp. No account numbers, no routing, no awkward cash handoff.
                   </p>
                 </div>
               </div>
@@ -43,11 +39,9 @@ export const EidiSection: React.FC = () => {
                   ✉
                 </span>
                 <div>
-                  <h3 className="font-black text-lg text-black uppercase">
-                    Custom digital greeting envelopes.
-                  </h3>
-                  <p className="text-stone-700 font-medium text-sm mt-1 leading-relaxed">
-                    When she unlocks the link, it opens a beautifully raw digital envelope with custom prayers, audio notes, or localized animated cards from family.
+                  <h3 className="type-h3 text-black">ENVELOPES THAT ACTUALLY FEEL LIKE THEM.</h3>
+                  <p className="type-body text-stone-700 text-sm mt-1">
+                    A prayer, a voice note, a sticker pack — wrapped around the gift, not just a bank notification.
                   </p>
                 </div>
               </div>
@@ -60,11 +54,9 @@ export const EidiSection: React.FC = () => {
                   ♥
                 </span>
                 <div>
-                  <h3 className="font-black text-lg text-black uppercase">
-                    Straight to her vault.
-                  </h3>
-                  <p className="text-stone-700 font-medium text-sm mt-1 leading-relaxed">
-                    Funds hit her YouthPay balance instantly, automatically safely set aside toward her active savings challenges or ready to spend securely.
+                  <h3 className="type-h3 text-black">STRAIGHT TO YOUR VAULT.</h3>
+                  <p className="type-body text-stone-700 text-sm mt-1">
+                    Funds land in your balance instantly. Spend it, or tuck it into a savings goal — your call.
                   </p>
                 </div>
               </div>
@@ -73,7 +65,7 @@ export const EidiSection: React.FC = () => {
           </div>
         </div>
 
-        {/* Right Side: Empty Mobile Device Viewport Mockup Column Frame */}
+        {/* Right: Mobile Mockup */}
         <div className="lg:col-span-5 flex justify-center lg:justify-end order-1 lg:order-2">
           <MobileFrame />
         </div>
